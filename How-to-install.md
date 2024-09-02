@@ -11,7 +11,7 @@ The add-on is listed on the [Mozilla Add-Ons Browser](https://addons.mozilla.org
 - Select the file ```shorts-dont-loop-firefox-VERSION.zip```
 
 ## Option 3 - Install temporarily
-Alternatively, you can install it temporarirly (until you close the web browser). Here is how:
+Alternatively, you can install it temporary (until you close the web browser). Here is how:
 
 - Navigate to ```about:addons```
 - Go to the "Extensions" tab
